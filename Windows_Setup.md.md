@@ -1,10 +1,11 @@
 # Software Setup on Windows OS for C Programming
 
 ## IDE
-[Visula Studio Code](https://code.visualstudio.com/docs/cpp/config-mingw) for compiling and debuggin the code.
+* [Visual Studio Code](https://code.visualstudio.com/docs/cpp/config-mingw) for compiling and debugging the code.
+* How to setup, compile and run the C/C++ code - [Video](https://www.youtube.com/watch?v=jvg4VtYEhKU) , [Article](https://www.javatpoint.com/how-to-run-a-c-program-in-visual-studio-code)
 
 ### Build tools
-* [Make Installer](http://gnuwin32.sourceforge.net/downlinks/make.php) from [GNUWin32](http://gnuwin32.sourceforge.net/packages/make.htm) for automating the build without usign IDE
+* [Make Installer](http://gnuwin32.sourceforge.net/downlinks/make.php) from [GNUWin32](http://gnuwin32.sourceforge.net/packages/make.htm) for automating the build without using IDE
 
 ### Code Analysis
 * [cppcheck](http://cppcheck.sourceforge.net/) for Static Analysis
@@ -19,3 +20,4 @@
 
 ### Documentation
 * [Doxygen](https://www.doxygen.nl/download.html)
+* [Step by step Guide](https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-code-for-beginners/)
