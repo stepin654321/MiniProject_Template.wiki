@@ -73,16 +73,16 @@ int divide(int operand1, int operand2);
 #### Windows OS
 |Step-1|Step-2|
 |:--:|:--:|
-|![Doxywizard](images/doxywizard.png)|![Doxywizard](images/doxywizard1.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/doxywizard.png)|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/doxywizard1.png)|
 
 #### Linux OS
 * Type the below command
 ```
     doxywizard
 ```
-|Step-1|
+|Launch Doxygen Software|
 |:--:|
-|![Doxywizard](images/Linux_doxygen1.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen1.png)|
 
 ### Creating Doxygen file
 * Change the Project name to "Calculator".
@@ -110,7 +110,7 @@ int divide(int operand1, int operand2);
 
 |Setup Paths|
 |:--:|
-|![Doxywizard](images/Linux_doxygen2.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen2.png)|
 
 ### Setup Mode
 * Change the Optimization method to C
@@ -118,7 +118,7 @@ int divide(int operand1, int operand2);
 
 |Setup Mode|
 |:--:|
-|![Doxywizard](images/Linux_doxygen3.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen3.png)|
 
 ### Setup Output
 * Select the mode as **HTML** only
@@ -126,7 +126,7 @@ int divide(int operand1, int operand2);
 
 |Setup Output|
 |:--:|
-|![Doxywizard](images/Linux_doxygen4.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen4.png)|
 
 ### Setup Diagrams
 * Select **No Diagrams**
@@ -134,7 +134,7 @@ int divide(int operand1, int operand2);
 
 |Setup Diagrams|
 |:--:|
-|![Doxywizard](images/Linux_doxygen5.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen5.png)|
 
 ## Step-4: Generate Documents
 * Click **Run doxygen** and check that it is finished without errors.
@@ -145,7 +145,7 @@ int divide(int operand1, int operand2);
 
 |Generate Documents|
 |:--:|
-|![Doxywizard](images/Linux_doxygen6.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen6.png)|
 
 ## Step-5: View Generated Documents
 * Click **Show HTML Output** to view genrated files in browser.
@@ -154,9 +154,9 @@ int divide(int operand1, int operand2);
 
 * Click on **calculator_operations.h** to view docuemnts for functions.
 
-|Main Page|Subpage|
+|Main Page|Sub Page|
 |:--:|:--:|
-|![Doxywizard](images/Linux_doxygen7.png)|![Doxywizard](images/Linux_doxygen8.png)|
+|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen7.png)|![Doxywizard](https://github.com/stepin654321/MiniProject_Template/blob/master/images/Linux_doxygen8.png)|
 
 ## Step-6: Learning more about Doxygen
 * To understand each option of Doxygen Follow this [Tutorial1](https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-code-for-beginners/) and [Tutorial2](https://os.mbed.com/media/uploads/defiantgti/doxygentutorial.pdf)
