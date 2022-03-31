@@ -19,5 +19,5 @@
 * [Unit test](http://www.throwtheswitch.org/unity)
 
 ## Documentation
-* [Doxygen](https://www.doxygen.nl/download.html)
+* [Doxygen](https://www.doxygen.nl/download.html), [link2](https://sourceforge.net/projects/doxygen/)
 * [Step by step Guide](https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-code-for-beginners/)
